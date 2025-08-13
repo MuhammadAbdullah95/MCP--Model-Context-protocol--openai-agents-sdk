@@ -1,0 +1,22 @@
+[project]
+name = "mcp-practicr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "muhammadabdullah95", email = "ma2404374@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp-server-fetch>=2025.4.7",
+    "mcp[cli]>=1.12.4",
+    "openai-agents>=0.2.6",
+    "python-dotenv>=1.1.1",
+]
+
+[project.scripts]
+mcp-practicr = "mcp_practicr:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
